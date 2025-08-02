@@ -1,0 +1,25 @@
+body{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #34454E;
+    color: whitesmoke;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    margin-top: 100px;
+}
+
+.root{
+    display: flex;
+    height: 500px;
+    margin: 30px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #1F2A32;
+    box-shadow: 12px 12px 5px rgba(0, 0, 0, 0.15);
+
+}
+
+#music-icon{
+    filter: grayscale(100%);
+}
